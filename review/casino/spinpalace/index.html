@@ -7,6 +7,10 @@
       content="Intelligent review of Spin Palace Casino and Spin Palace mobile casino application"
     />
     <title>Spin Palace | Spin Palace Casino | Spin Palace Mobile Casino</title>
+    <link rel="canonical" href="https://pokiesforaustralia.com/review/casino/spinpalace/" />
+    <link rel="icon" href="../../../favicon.png" sizes="32x32" type="image/png" />
+    <link rel="shortcut icon" href="../../../favicon.ico" type="image/x-icon" />
+    <link rel="apple-touch-icon" href="../../../apple-touch-icon.png" />
     <link
       rel="stylesheet"
       type="text/css"
@@ -38,7 +42,7 @@
             rel="home"
             title="Pokies for Australia"
             class="home"
-            href="../../../index.html"
+            href="/"
             >Pokies for Australia</a
           >
           <div class="tagline">Aussie pokies review</div>
@@ -47,12 +51,12 @@
               <div class="topMenuInner png">
                 <div class="menu-top-navigation-container">
                   <ul id="menu-top-navigation" class="menu">
-                    <li><a href="../../../index.html">Home</a></li>
-                    <li><a href="../../../reviews/index.html">Reviews</a></li>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/reviews/">Reviews</a></li>
                     <li>
-                      <a href="../../../category/news/index.html">News</a>
+                      <a href="/category/news/">News</a>
                     </li>
-                    <li><a href="../../../games/index.html">Games</a></li>
+                    <li><a href="/games/">Games</a></li>
                   </ul>
                 </div>
               </div>
@@ -108,17 +112,17 @@
                   <div class="relatedInfo">
                     <h4>Related Articles</h4>
                     <a
-                      href="../../../penny-slot-machine-makes-things-better/index.html"
+                      href="/penny-slot-machine-makes-things-better/"
                       title="Penny Slot Machine Makes Things Better"
                       >Penny Slot Machine Makes Things Better</a
                     >
                     <a
-                      href="../../../the-game-of-roulette/index.html"
+                      href="/the-game-of-roulette/"
                       title="The game of Roulette"
                       >The game of Roulette</a
                     >
                     <a
-                      href="../../../online-casinos-games-the-perfect-way-for-beginners-to-gain-experience/index.html"
+                      href="/online-casinos-games-the-perfect-way-for-beginners-to-gain-experience/"
                       title="Online casinos games &#8211; the perfect way for beginners to gain experience"
                       >Online casinos games &#8211; the perfect way for
                       beginners to gain experience</a
@@ -206,14 +210,26 @@
     <div class="footer" id="footer" role="contentinfo">
       <div class="botMenu">
         <ul class="menu" id="menu-bottom-navigation">
-          <li><a href="../../../index.html">Home</a></li>
-          <li><a href="../../../reviews/index.html">Reviews</a></li>
-          <li><a href="../../../category/news/index.html">News</a></li>
-          <li><a href="../../../contact/index.html">Contact Us</a></li>
+          <li><a href="/">Home</a></li>
+          <li><a href="/reviews/">Reviews</a></li>
+          <li><a href="/category/news/">News</a></li>
+          <li><a href="/contact/">Contact Us</a></li>
         </ul>
       </div>
-      <div class="copy">Copyright &copy; 2011-2025.</div>
+      <div class="copy">Copyright &copy; 2011-<span data-current-year>2026</span>.</div>
     </div>
     <script defer src="../../../wp-content/themes/default-2/js/offers.js"></script>
-  </body>
+  <script>
+document.querySelectorAll("[data-current-year]").forEach(function (el) {
+  var year = String(new Date().getFullYear());
+  if (el.tagName === "META") {
+    el.setAttribute("content", el.getAttribute("content").replace(/20\d{2}(?![\s\S]*20\d{2})/, year));
+  } else if (el.tagName === "TITLE") {
+    el.textContent = el.textContent.replace(/20\d{2}(?![\s\S]*20\d{2})/, year);
+  } else {
+    el.textContent = year;
+  }
+});
+</script>
+</body>
 </html>
